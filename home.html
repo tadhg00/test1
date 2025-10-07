@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Research Site (test)</title>
+  <!-- Y2K / early-2000s aesthetic single-file homepage -->
+  <style>
+    /* page framing */
+    :root{--bg1:#001a2e;--accent:#39ff14;--pink:#ff66cc;--glass:rgba(255,255,255,0.06)}
+    html,body{height:100%;margin:0;font-family: 'Verdana', Geneva, Tahoma, sans-serif;background: radial-gradient(circle at 10% 10%, #07233f 0%, #001220 30%, #000 100%);color:#e6f7ff}
+    .wrapper{width:900px;max-width:95%;margin:28px auto;padding:14px;border:3px solid #0ff;box-shadow:0 12px 40px rgba(0,0,0,.7);background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:6px}
+
+    /* header */
+    .header{display:flex;align-items:center;gap:12px}
+    .logo{display:flex;align-items:center;gap:10px}
+    .logo .badge{ width:88px;height:88px;display:flex;align-items:center;justify-content:center;font-weight:bold;color:#051;transform:rotate(-6deg)}
+    h1 {
+  font-family: "Golden Girdle", Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 28px;
+  margin: 0;
+  letter-spacing: 1px;
+  color: #bff;
+}
+    .sub{font-size:12px;color:#9fd;opacity:.9}
+
+    /* old-school nav */
+    nav{margin-top:12px;border-top:2px solid rgba(255,255,255,.06);padding-top:10px}
+    .navlist{display:flex;gap:8px}
+    .navlist a{display:inline-block;padding:8px 12px;background:linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,0.01));border:1px solid rgba(255,255,255,.06);text-decoration:none;color:#dff;font-weight:bold;font-size:13px;border-radius:4px;box-shadow:0 2px 0 rgba(0,0,0,.4);transition:transform .12s}
+    .navlist a:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(0,0,0,.6)}
+
+    /* two-column content */
+    .content{display:grid;grid-template-columns:2fr 1fr;gap:12px;margin-top:12px}
+
+    /* main box */
+    .card{background:var(--glass);padding:12px;border-radius:6px;border:1px solid rgba(255,255,255,0.03)}
+    .hero{height:220px;border-radius:6px;display:flex;align-items:center;justify-content:center;background-image:radial-gradient(circle at 20% 20%, rgba(255,255,255,.03), transparent 20%), repeating-linear-gradient(45deg, rgba(255,255,255,0.01) 0 2px, transparent 2px 6px);position:relative;overflow:hidden}
+    .hero .glitch{font-size:44px;font-weight:900;letter-spacing:2px;color:#fff;text-shadow:0 0 10px rgba(255,255,255,.2), -2px 0 0 #f0f, 2px 0 0 #0ff;transform:skewX(-6deg)}
+
+    /* marquee & news ticker */
+    .ticker{margin-top:8px;background:rgba(0,0,0,0.25);padding:6px;border-radius:4px;overflow:hidden}
+    .ticker marquee{font-weight:bold;color:#efe}
+
+    /* right column widgets */
+    .widget{margin-bottom:12px}
+    .counter{font-family:monospace;background:#000;border:2px inset rgba(255,255,255,.04);padding:8px;border-radius:4px}
+
+    /* retro buttons */
+    .big-button{display:inline-block;padding:10px 16px;background:linear-gradient(180deg,#ff8 0%,#f80 100%);border:2px solid #fff;border-radius:8px;font-weight:700;color:#522;box-shadow:0 6px 0 rgba(0,0,0,.3)}
+
+    /* footer */
+    footer{margin-top:16px;font-size:12px;color:#9fd;display:flex;justify-content:space-between;align-items:center}
+
+    /* tiny animations */
+    @keyframes blink{0%{opacity:1}50%{opacity:.2}100%{opacity:1}}
+    .blink{animation:blink 1.4s infinite}
+
+    /* faux popup windows (nostalgic) */
+    .popup{position:absolute;right:20px;top:20px;width:220px;background:linear-gradient(180deg, rgba(255,255,255,.02), rgba(255,255,255,.01));border:2px solid rgba(255,255,255,.06);padding:8px;border-radius:4px;box-shadow:8px 16px 40px rgba(0,0,0,.6)}
+    .popup .title{font-weight:bold;background:linear-gradient(90deg,#223 0%,#114 100%);padding:6px;border-radius:3px;color:#cff;margin:-8px -8px 8px -8px}
+
+    /* mobile tweaks */
+    @media (max-width:640px){.content{grid-template-columns:1fr}.popup{position:static;margin-top:8px}}
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <header class="header">
+      <div class="logo">
+        <div class="badge">
+  <img src="chromeglobe.png" alt="Site logo" style="width:100%; height:100%; object-fit:contain;">
+</div>
+        <div>
+          <h1>Retro Research Hub</h1>
+          <div class="sub">a playful throwback — research project homepage</div>
+        </div>
+      </div>
+      <div style="margin-left:auto;text-align:right;font-size:12px;color:#9fd">
+        <div>Visitors: <span id="visnum">0</span></div>
+        <div class="blink">Online</div>
+      </div>
+    </header>
+
+    <nav>
+      <div class="navlist">
+        <a href="#">Home</a>
+        <a href="#">Project</a>
+        <a href="#">Data</a>
+        <a href="#">Archive</a>
+        <a href="#">Contact</a>
+      </div>
+    </nav>
+
+    <main class="content">
+      <section>
+        <div class="card">
+          <div class="hero">
+            <div class="glitch">DH6033
+                <break></break>CONCEPTUAL INTRO TO DAH
+            </div>
+            <div class="popup">
+             
+            </div>
+          </div>
+
+          <div class="ticker card" style="margin-top:10px">
+            <marquee behavior="scroll" scrollamount="6">⚡️ This site intentionally uses a static build & minimal assets to lower carbon emissions — inspired by DHCC principles & minimal computing.</marquee>
+          </div>
+
+          <article style="margin-top:12px;line-height:1.5;color:#ddf;font-size:15px">
+            <h2 style="margin-top:0;font-size:18px;color:#cff">About this project</h2>
+            <p>Test run for my research site.</p>
+            <p style="margin-bottom:0">*not sustainable enough yet*</p>
+          </article>
+        </div>
+
+        <div class="card" style="margin-top:12px">
+          <h3 style="margin:6px 0">Downloads</h3>
+          <p style="margin:6px 0">Grab project artifacts (lightweight):</p>
+          <a class="big-button" href="#" role="button">ZIP Archive</a>
+        </div>
+      </section>
+
+      <aside>
+        <div class="widget card">
+          <h4 style="margin:6px 0">Quick Links</h4>
+          <ul style="padding-left:18px;margin:6px 0;color:#dff">
+            <li><a href="#">Sustainable Hosting</a></li>
+            <li><a href="#">Minimal Computing</a></li>
+            <li><a href="#">Case Studies</a></li>
+          </ul>
+        </div>
+
+        <div class="widget card">
+          <h4 style="margin:6px 0">Visitor Counter</h4>
+          <div class="counter" id="counter">000000</div>
+        </div>
+
+        <div class="widget card">
+          <h4 style="margin:6px 0">Retro Media</h4>
+          <div style="display:flex;gap:8px;flex-wrap:wrap">
+            <div style="width:80px;height:60px;background:linear-gradient(45deg,#f6d 0%,#9ff 100%);display:flex;align-items:center;justify-content:center;border-radius:4px;font-weight:bold;color:#034">GIF</div>
+            <div style="width:80px;height:60px;background:repeating-linear-gradient(45deg,#0002,#0000 6px);display:flex;align-items:center;justify-content:center;border-radius:4px;color:#fff">IMG</div>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      <div>© Retro Research Hub — lightweight & static</div>
+      <div style="font-size:11px">Built for GitHub Pages • Minimal Computing</div>
+    </footer>
+  </div>
+
+  <script>
+    // playful fake visitor number & counter
+    const v = Math.floor(1000 + Math.random()*90000);
+    document.getElementById('visnum').textContent = v.toLocaleString();
+
+    // animated counter that looks like an old server counter
+    const counterEl = document.getElementById('counter');
+    let count = Math.floor(Math.random()*900000)+100000;
+    function pad(n){return String(n).padStart(6,'0')}
+    counterEl.textContent = pad(count);
+    setInterval(()=>{count += Math.floor(Math.random()*7); counterEl.textContent = pad(count)}, 1200);
+
+    // tiny glitch effect (subtle)
+    const glitch = document.querySelector('.glitch');
+    setInterval(()=>{
+      glitch.style.textShadow = `-2px 0 0 #f0f, 2px 0 0 #0ff, 0 0 ${Math.random()*12}px rgba(255,255,255,.4)`;
+    }, 350);
+  </script>
+</body>
+</html><class>dfgrhgr<</class>
